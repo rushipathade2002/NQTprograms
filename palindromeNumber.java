@@ -9,7 +9,6 @@ public class palindromeNumber {
             int digit = num%10;
             rev = rev * 10 + digit;
             num = num/10;
-
         }
 
         if(temp == rev){
